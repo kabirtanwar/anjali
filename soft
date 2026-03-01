@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anjali</title>
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background: radial-gradient(circle at 30% 20%, #1c1a18, #0f0e0d 70%);
+    color: #f3eee6;
+    line-height: 2.1;
+    overflow-x: hidden;
+    letter-spacing: 0.3px;
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: 600;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+    color: #f5e9d8;
+}
+
+p {
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-bottom: 28px;
+    color: #e8dcc8;
+    text-shadow: 0px 0px 1px rgba(255, 230, 200, 0.1);
+}
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle at 20% 20%, #1a1a2e, #0b0b12 60%);
+    color: #f8f8ff;
+    line-height: 1.9;
+    overflow-x: hidden;
+}
+
+/* 🌌 STARS */
+.stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    opacity: 0.8;
+    border-radius: 50%;
+    animation: twinkle 4s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.2; transform: scale(1); }
+    to { opacity: 1; transform: scale(1.6); }
+}
+
+section {
+    min-height: 100vh;
+    padding: 100px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.container {
+    max-width: 750px;
+    backdrop-filter: blur(6px);
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 600;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+    background: linear-gradient(90deg, #ffffff, #d6d6ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+p {
+    font-size: 1.15rem;
+    font-weight: 300;
+    margin-bottom: 22px;
+    color: #e4e4f5;
+}
+
+/* subtle glass effect */
+.soft, .distance, .reassure, .hidden, .closing {
+    background: rgba(255,255,255,0.02);
+}
+
+.hidden-button {
+    margin-top: 40px;
+    font-size: 0.9rem;
+    opacity: 0.5;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.hidden-button:hover {
+    opacity: 1;
+}
+
+#hiddenSection {
+    display: none;
+    margin-top: 40px;
+    animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.final-button {
+    margin-top: 40px;
+    padding: 12px 30px;
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.final-button:hover {
+    background: white;
+    color: black;
+}
+
+#finalMessage {
+    display: none;
+    margin-top: 40px;
+    animation: fadeIn 1.5s ease forwards;
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_9c4e4b2a87.mp3?filename=ambient-piano-110397.mp3" type="audio/mp3">
+</audio>
+
+<div class="stars" id="stars"></div>
+
+<section>
+<div class="container">
+<h1>Anjali</h1>
+
+<p>I don’t know how to start this without sounding dramatic<br>
+so I won’t.</p>
+
+<p>I just needed one place<br>
+where it’s only us<br>
+no distance<br>
+no bad days<br>
+no overthinking.</p>
+
+<p>Just this.</p>
+
+<p>And the fact that…<br>
+I choose you.</p>
+</div>
+</section>
+
+<section class="soft">
+<div class="container">
+<p><em>“And will you in Sarojini soon?”</em></p>
+
+<p>LIKE ??? 😭</p>
+
+<p>Who makes long distance feel like a random Delhi evening?</p>
+
+<p>Only you.</p>
+
+<p>You irritate me sometimes.<br>
+But even that irritation feels safe.</p>
+
+<p>Which is concerning.<br>
+Because now I’m emotionally attached to your chaos.</p>
+</div>
+</section>
+
+<section class="distance">
+<div class="container">
+<p>Distance is weird.</p>
+
+<p>Some days it’s fine.<br>
+Some days it’s loud.</p>
+
+<p>But not once did it make me question us.</p>
+
+<p>You show up.<br>
+You stay.</p>
+
+<p>That matters more than speeches ever could.</p>
+</div>
+</section>
+
+<section class="reassure">
+<div class="container">
+<p>You are not loved only on your good days.</p>
+<p>I see you when you’re tired.</p>
+<p>And I’m still here.</p>
+<p>Because I want to be.</p>
+</div>
+</section>
+
+<section class="hidden">
+<div class="container">
+
+<div class="hidden-button" onclick="toggleHidden()">
+Why I Choose You
+</div>
+
+<div id="hiddenSection">
+<p>You communicate.</p>
+<p>You stay consistent.</p>
+<p>You chose connection over ego.</p>
+
+<p>I choose you.</p>
+<p>And steady is powerful.</p>
+</div>
+
+</div>
+</section>
+
+<section class="closing">
+<div class="container">
+
+<button class="final-button" onclick="showFinal()">
+Click if you're sure
+</button>
+
+<div id="finalMessage">
+<p>It’s me.</p>
+<p>Always me.</p>
+</div>
+
+</div>
+</section>
+
+<script>
+const starsContainer = document.getElementById("stars");
+for(let i=0; i<200; i++){
+    let star = document.createElement("div");
+    star.className = "star";
+    star.style.top = Math.random() * 100 + "%";
+    star.style.left = Math.random() * 100 + "%";
+    star.style.animationDelay = Math.random() * 4 + "s";
+    starsContainer.appendChild(star);
+}
+
+function toggleHidden() {
+  var x = document.getElementById("hiddenSection");
+  x.style.display = x.style.display === "block" ? "none" : "block";
+}
+
+function showFinal() {
+  document.getElementById("finalMessage").style.display = "block";
+}
+</script>
+
+</body>
+</html>
